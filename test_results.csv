@@ -1,0 +1,4 @@
+hypothesis,H0,test,statistic,p_value,effect,decision
+H0-1,failed share: night slots = day slots,chi-square,11.86,0.0005742239565453556,"night 3.00% (n=9,989) vs day 2.38% (n=32,294)",H0 rejected
+H0-2,failed share: busy days = other days,chi-square,17.47,2.9237361408749483e-05,"busy days 2.23% (n=22,989) vs other days 2.88% (n=19,294)",H0 rejected
+H0-3,failed share: Kazakh = foreign trucks,chi-square,808.26,8.615940294457261e-178,"KZ plates 1.12% (n=29,749) vs foreign 5.87% (n=12,534)",H0 rejected

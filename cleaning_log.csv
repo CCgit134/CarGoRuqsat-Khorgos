@@ -1,0 +1,6 @@
+step,rows,reason
+raw rows,42509,
+exact duplicates removed,186,"same truck, slot and status seen twice while pages shifted"
+bad date/hour removed,0,cannot be analysed
+in-progress status removed,40,no final outcome yet (pre-registered)
+days without weather,0,left empty
